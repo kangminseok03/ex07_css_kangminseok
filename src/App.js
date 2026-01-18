@@ -1,25 +1,23 @@
-import logo from './logo.svg';
+//import logo from './logo.svg';
 import './App.css';
+//import Test01 from './components/Test/TestCom01';
+//import Test02 from './components/Test/TestCom02';
+import Test03 from './components/Test/TestCom03';
+import IndexCon from './containers/IndexCon';
+import LoginCon from './containers/LoginCon';
+import { Route, Routes } from 'react-router-dom';
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+  return (<>
+    <Routes>
+      <Route path='' element={<IndexCon />} />
+      <Route path='/login' element={<LoginCon />} />
+    </Routes>
+
+  {/*
+    <Test03 />
+  */}
+  </>);
 }
 
 export default App;
